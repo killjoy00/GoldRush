@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-11-27T21:40:43Z",
-  "run_id": "46071810165",
+  "checked_at": "2026-11-28T20:37:25Z",
+  "run_id": "46187349852",
   "apps": {
     "gold-rush": {
       "bundle": "com.killjoy00.goldrush",
@@ -67,9 +67,9 @@
           "version": "1.0",
           "build": "17",
           "processing": "VALID",
-          "internal": "IN_BETA_TESTING",
-          "external": "READY_FOR_BETA_SUBMISSION",
-          "expired": false
+          "internal": "EXPIRED",
+          "external": "EXPIRED",
+          "expired": true
         },
         {
           "version": "1.0",
