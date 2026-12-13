@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-12T06:11:54Z",
-  "run_id": "48940232786",
+  "checked_at": "2026-12-13T04:56:58Z",
+  "run_id": "49069125815",
   "apps": {
     "gold-rush": {
       "bundle": "com.killjoy00.goldrush",
