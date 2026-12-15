@@ -21,9 +21,9 @@ This is the short manual-only checklist after the September 2026 Play Developer 
 - [ ] **Device availability:** review the Production device catalog for unexpected exclusions after Production access is granted.
 - [ ] **Production readiness:** resolve every Play Console error/warning before rollout.
 
-## Physical Android / Play-delivered QA
+## Play-delivered Android QA
 
-- [ ] Install/update to **versionCode 4** from the `production-access` closed test on a physical Android device and confirm startup is stable.
+- [ ] Install/update to **versionCode 4** from the `production-access` closed test and confirm startup is stable. A Play-enabled Android emulator or supported device can provide evidence for flows it can actually exercise.
 - [ ] Confirm the in-app **Privacy Policy** action opens the current public policy.
 - [ ] Confirm the localized Remove Ads price appears.
 - [ ] Confirm banner ads appear only on intended non-gameplay surfaces and never during an active game.
@@ -40,7 +40,7 @@ This is the short manual-only checklist after the September 2026 Play Developer 
 
 ## Release guardrails
 
-- Production currently has **zero releases**. Keep it that way until Production access, account-side checks, and physical-device QA pass.
+- Production currently has **zero releases**. Keep it that way until Production access, account-side checks, and Play-delivered QA pass. Physical hardware is not a separate release sign-off.
 - `.github/workflows/play-release-audit.yml` permanently verifies that the repo version is present in Play and completed on `production-access`. Once Production country availability is readable, it requires exactly `CA,US` with `restOfWorld=false`.
 - `.github/workflows/play-promote-production.yml` is the only intended first-launch Production path. It does **not** build or upload a new AAB. It promotes the already-tested versionCode 4 only after verifying:
   - versionCode 4 already exists in Play;

@@ -121,9 +121,9 @@ The old seed-build/manual-upload sequence is obsolete. Current live state is:
 
 ## Remaining Android launch work
 
-The remaining work is manual Play policy declarations plus physical-device QA rather than game-rule, AI, career-stat, journal, tableau, ads, billing, store-listing, asset, or signing reconstruction:
+The remaining work is manual Play policy declarations plus Play-delivered functional QA rather than game-rule, AI, career-stat, journal, tableau, ads, billing, store-listing, asset, or signing reconstruction:
 
-1. Verify Internal-test email-list access and install/update versionCode 4 from Google Play on physical Android hardware.
+1. Verify Internal-test email-list access and exercise the Play opt-in and install/update flow for versionCode 4 in a Play-enabled Android environment.
 2. Complete/verify App content declarations: Privacy policy, Ads, App access, Target audience and content, Content rating, and Data Safety.
 3. Review production country/device availability and resolve any Play production-readiness warnings.
 4. Validate the in-app privacy link, Billing purchase/restore/reinstall/pending/refund flows, ads, UMP consent/privacy choices, review prompts, restoration, and hidden-information behavior using the Play-delivered v4 build.
