@@ -27,6 +27,6 @@ Release automation:
 - `.github/workflows/play-sync-store-listing.yml` validates and publishes the English listing text through the Play Developer API.
 - `.github/workflows/play-release-audit.yml` performs the reusable read-only Play state audit.
 
-Before production rollout, complete the manual Play App content declarations and real-device Internal-test QA described in `docs/ANDROID_RELEASE_READINESS.md` and `docs/play-store/production-checklist.md`.
+Before production rollout, complete the manual Play App content declarations and Play-delivered QA described in `docs/ANDROID_RELEASE_READINESS.md` and `docs/play-store/production-checklist.md`.
 
 **Version code 3 is consumed by Play. Any later binary must use versionCode 4 or higher.**

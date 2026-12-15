@@ -55,12 +55,12 @@ The Android Publisher API does not expose every Play Console declaration. The re
 3. Open `https://killjoy00.github.io/GoldRush/privacy.html` once in a normal browser and confirm it loads the current Gold Rush policy, then save that URL in the Play Privacy policy declaration.
 4. Review production country/device availability and distribution settings in Play Console. The country-availability API did not return usable production targeting data before a production release exists.
 5. Resolve every production-review error or warning shown by Play Console before starting production rollout.
-6. Keep Production empty until the physical-device/internal-test QA below passes.
+6. Keep Production empty until the Play-delivered QA below passes.
 7. Any later binary must increment `versionCode` to at least 5 before running `Android Play release`.
 
-### Physical-device / Play-delivered QA
+### Play-delivered Android QA
 
-- Install/update to versionCode 4 from the Google Play `production-access` closed-test opt-in/install flow on a physical Android device and confirm startup stability.
+- Install/update to versionCode 4 from the Google Play `production-access` closed-test opt-in/install flow and confirm startup stability. A Play-enabled emulator or supported device can be used for flows it supports. Record the environment and what was observed. A build, upload, or test-double result alone does not prove a real Play transaction or UMP response. Physical hardware is not a separate release sign-off.
 - Confirm the new Privacy Policy action opens the public Gold Rush policy.
 - Confirm the menu shows the localized Remove Ads price returned by Play.
 - Confirm banner ads appear only on intended non-gameplay surfaces before purchase and never during an active game.
