@@ -24,7 +24,7 @@ jobs:
         env:
           ACCESS_TOKEN: ${{ steps.auth.outputs.access_token }}
           PACKAGE_NAME: com.killjoy00.goldrush
-          CONTACT_EMAIL: killjoy00@yahoo.com
+          CONTACT_EMAIL: gamingforwardllc@gmail.com
           CONTACT_WEBSITE: https://killjoy00.github.io/
         shell: bash
         run: |

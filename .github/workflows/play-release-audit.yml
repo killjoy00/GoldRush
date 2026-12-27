@@ -29,7 +29,7 @@ jobs:
           PRODUCT_ID: com.killjoy00.goldrush.removeads
           CLOSED_TRACK: production-access
           EXPECTED_CONTACT_WEBSITE: https://killjoy00.github.io/
-          EXPECTED_CONTACT_EMAIL: killjoy00@yahoo.com
+          EXPECTED_CONTACT_EMAIL: gamingforwardllc@gmail.com
         shell: bash
         run: |
           set -euo pipefail
